@@ -1,0 +1,1 @@
+Answer the question: "what happens when an instance stops running?"
