@@ -1,0 +1,1 @@
+Answer the question: "what happens when you reboot an instance and what can you do?"
