@@ -51,6 +51,8 @@
 # **Screenshot of connect Rails application to EC2:-**
 
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/23.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/24.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/25.png)
 
 # **Screenshots of S3 bucket:-**
 
