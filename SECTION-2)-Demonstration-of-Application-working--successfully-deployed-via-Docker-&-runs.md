@@ -6,7 +6,7 @@
    * docker login --username=dhvanibhatt3
    * docker run --rm -p 3000:3000 "image ID"
 
-Screenshots for each step:-
+Screenshots of EC2 deployment process:-
 
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/6.png)
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/7.png)
