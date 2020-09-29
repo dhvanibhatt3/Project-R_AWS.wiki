@@ -1,4 +1,4 @@
-* # **Project Description:**
+* # **Project Description--PhotoSiteApp**
 This is a Ruby on Rails application that implements a Photo Sharing site. Data for comments pre entered into a SQL-Lite database. Photos are stored in S3 bucket. Which are referenced inside database entries. Docker container created for the project. Which is deployed on AWS EC2.
 
 
