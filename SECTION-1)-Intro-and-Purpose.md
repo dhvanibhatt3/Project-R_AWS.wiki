@@ -14,3 +14,15 @@ Commands for that:
 2. docker tag photosite dhvanibhatt3/photo-site-app-1
 3. docker login --username=dhvanibhatt3
 4. docker push photosite dhvanibhatt3/photo-site-app-1
+
+Screenshots of docker container:-
+
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/1.png)
+
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/2.png)
+
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/3.png)
+
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/4.png)
+
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/5.png)
