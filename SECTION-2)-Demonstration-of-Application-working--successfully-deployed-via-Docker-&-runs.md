@@ -1,7 +1,9 @@
 1)Launch instance in AWS EC2
+
 2)Create docker file in Ruby Mine
 
 3)Build and push docker image to dockerhub
+
 ->Commands:-
 * docker build -t photosite
 * docker tab photosite "user name"/"repositary name"
@@ -9,6 +11,7 @@
 * docker push "username"/"repositary name"
 
 4)Connect docker to AWS
+
 ->Commands:-
 * sudo chmod 666 /var/run/docker.sock
 * docker image ls
@@ -17,6 +20,7 @@
 * docker run -rm -p 3000:3000 "Image ID"
 
 5)Connect ROR to AWS
+
 ->Commands:-
 * scp -i "key" PhotoSiteApp.zip "ubuntu id":/home/ubuntu
 * cd PhotoSiteApp
