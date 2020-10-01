@@ -1,29 +1,26 @@
-1. Step-1 Launch Instance
-2. Step-2 Download private key
+1)Launch instance in AWS EC2
+2)Create docker file in Ruby Mine
 
-3. Step-3 Commands for connect docker to AWS
-   * sudo chmod 666 /var/run/docker.sock
-   * docker image ls
-   * docker login --username=dhvanibhatt3
-   * docker run --rm -p 3000:3000 "image ID"
+3)Build and push docker image to dockerhub
+->Commands:-
+* docker build -t photosite
+* docker tab photosite "user name"/"repositary name"
+* docker login --username="username"
+* docker push "username"/"repositary name"
 
-4. Step-4 Commands for connect ROR to AWS
-   * ruby -v 
-   * wget http://ftp.ruby-lang.org/pub/ruby/2.6/ruby-2.6.6.tar.gz
-   * tar -xzvf ruby-2.6.6.tar.gz 
-   * cd ruby-2.6.6/
-   * ./configure
-   * make
-   * sudo make install
-   * ruby -v
-   * sudo gem install rails 
-   * rails -v
-   * pwd 
-   * sudo gem update --system
-   * sudo gem install bundler
-   * cd PhotoSiteApp/
-   * sudo bundler update --bundler 
-   * scp -i ror.pem PhotoSiteApp.zip ubuntu@3.210.248.99:/home/ubuntu
+4)Connect docker to AWS
+->Commands:-
+* sudo chmod 666 /var/run/docker.sock
+* docker image ls
+* docker login --username=="username"
+* Password:"password"
+* docker run -rm -p 3000:3000 "Image ID"
+
+5)Connect ROR to AWS
+->Commands:-
+* scp -i "key" PhotoSiteApp.zip "ubuntu id":/home/ubuntu
+* cd PhotoSiteApp
+* rails server -b 0.0.0.0 -p 3000 -e devlopment PhotoSiteApp5
 
 # **Screenshots of Launch Instance:-**
 
