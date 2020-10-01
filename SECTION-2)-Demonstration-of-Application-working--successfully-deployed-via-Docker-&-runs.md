@@ -20,7 +20,7 @@
 ->Commands:-
 * scp -i "key" PhotoSiteApp.zip "ubuntu id":/home/ubuntu
 * cd PhotoSiteApp
-* rails server -b 0.0.0.0 -p 3000 -e devlopment PhotoSiteApp5
+* rails server -b 0.0.0.0 -p 3000 -e devlopment 
 
 # **Screenshots of Launch Instance:-**
 
@@ -36,6 +36,13 @@
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/15.png)
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/16.png)
 ![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/17.png)
+
+# **Screenshots of build and push docker image:-**
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/1.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/2.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/3.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/4.png)
+![](https://github.com/dhvanibhatt3/Project-R_AWS/blob/master/screenshots/5.png)
 
 # **Screenshots of connect docker to AWS:-**
 
